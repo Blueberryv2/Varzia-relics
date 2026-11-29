@@ -2,13 +2,13 @@
   "varzia": {
     "inventoryCheck": {
       "tier": "hourly",
-      "lastChecked": "2026-11-29T15:26:12.968Z"
+      "lastChecked": "2026-11-29T22:30:46.727Z"
     }
   },
   "newest": {
     "inventoryCheck": {
       "tier": "weekly",
-      "lastChecked": "2026-11-22T16:00:12.365Z"
+      "lastChecked": "2026-11-29T22:30:53.374Z"
     }
   }
 }
