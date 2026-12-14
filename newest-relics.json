@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-07T03:02:03.408Z",
+  "generatedAt": "2026-12-14T03:42:16.868Z",
   "setItems": [
-    "Citrine Prime",
-    "Corufell Prime",
-    "Steflos Prime"
+    "Kullervo Prime",
+    "Rauta Prime",
+    "Vitrica Prime"
   ],
   "relics": [
     {
-      "relic": "Meso C11",
+      "relic": "Neo A17",
       "relicValue": 0,
       "items": [
         {
-          "_id": "2ded7b50acb65154036a8d359bea7aec",
-          "itemName": "Citrine Prime Blueprint",
+          "_id": "974256a40f39ae17bda3003942351f01",
+          "itemName": "Afentis Prime Blueprint",
           "rarity": "Uncommon",
           "chance": 10,
           "price": 0,
@@ -20,8 +20,8 @@
           "weight": 0.00010000000000000002
         },
         {
-          "_id": "2f1a526a94cf4e5e64a3e8781f8dd3cf",
-          "itemName": "Daikyu Prime Upper Limb",
+          "_id": "1a62164c454b8633cafca261d00c3f1c",
+          "itemName": "Alternox Prime Barrel",
           "rarity": "Uncommon",
           "chance": 20,
           "price": 0,
@@ -38,8 +38,8 @@
           "weight": 0.0544
         },
         {
-          "_id": "09b661a7b05d22813e35766d6376536c",
-          "itemName": "Lavos Prime Chassis Blueprint",
+          "_id": "bac6d4daefbc939585f81e7efd67474f",
+          "itemName": "Kullervo Prime Blueprint",
           "rarity": "Uncommon",
           "chance": 16.67,
           "price": 0,
@@ -47,368 +47,8 @@
           "weight": 0.1350703733334322
         },
         {
-          "_id": "fa5971ba347995f7ffb5ad78a07107ca",
-          "itemName": "Paris Prime Blueprint",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.28483705259348174
-        },
-        {
-          "_id": "fbd093234df1b676f811caa64a5e4381",
-          "itemName": "Kompressa Prime Blueprint",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.5179926340770868
-        }
-      ]
-    },
-    {
-      "relic": "Neo C11",
-      "relicValue": 0,
-      "items": [
-        {
-          "_id": "707f2127411bf4138b44ec8fc4d36d32",
-          "itemName": "Caliban Prime Systems Blueprint",
-          "rarity": "Uncommon",
-          "chance": 10,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.00010000000000000002
-        },
-        {
-          "_id": "8ccd89edcf35a4a440935b3b9aee8531",
-          "itemName": "Cedo Prime Barrel",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.008000000000000005
-        },
-        {
-          "_id": "d9f88efbe255d169fdb79408e93eea6b",
-          "itemName": "Vadarya Prime Receiver",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.0544
-        },
-        {
-          "_id": "b3182139dda9df5dc42d018a9692c8d0",
-          "itemName": "Citrine Prime Chassis Blueprint",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.1350703733334322
-        },
-        {
-          "_id": "bd96716dfe22b562f893d0a5446d4512",
-          "itemName": "Lex Prime Receiver",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.28483705259348174
-        },
-        {
-          "_id": "ef5dec1f909b9860ad93dd95ff7db6e0",
-          "itemName": "Daikyu Prime Blueprint",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.5179926340770868
-        }
-      ]
-    },
-    {
-      "relic": "Axi C12",
-      "relicValue": 0,
-      "items": [
-        {
-          "_id": "c2223937b88deb1460fb68a01c8689c1",
-          "itemName": "Citrine Prime Neuroptics Blueprint",
-          "rarity": "Uncommon",
-          "chance": 10,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.00010000000000000002
-        },
-        {
-          "_id": "fc87db6c19fc234aefe4f000b6ee5974",
-          "itemName": "Kestrel Prime Blueprint",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.008000000000000005
-        },
-        {
-          "_id": "2444ed9772025767c7e4361bd7efa6b0",
-          "itemName": "Corufell Prime Handle",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.0544
-        },
-        {
-          "_id": "f7beacbe122fcccb6070344cbe7a60c3",
-          "itemName": "Vadarya Prime Stock",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.1350703733334322
-        },
-        {
-          "_id": "ef5dec1f909b9860ad93dd95ff7db6e0",
-          "itemName": "Daikyu Prime Blueprint",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.28483705259348174
-        },
-        {
-          "_id": "7a694ab7c05e0ee235ee4dd6873dd20f",
-          "itemName": "Alternox Prime Receiver",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.5179926340770868
-        }
-      ]
-    },
-    {
-      "relic": "Lith S19",
-      "relicValue": 0,
-      "items": [
-        {
-          "_id": "8dac1c4170057091a7cd0cfcf66b8905",
-          "itemName": "Sarofang Prime Blade",
-          "rarity": "Uncommon",
-          "chance": 10,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.00010000000000000002
-        },
-        {
-          "_id": "fac2551e31071237c99c585dbb387b2b",
-          "itemName": "Orthos Prime Blueprint",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.008000000000000005
-        },
-        {
-          "_id": "8666500cee4ceb2ca075f4e2b29a7920",
-          "itemName": "Citrine Prime Systems Blueprint",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.0544
-        },
-        {
-          "_id": "f1d3923651587359f9444f183330e4c2",
-          "itemName": "Forma Blueprint",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.1350703733334322
-        },
-        {
-          "_id": "27b3d3259c2f10457bd73f830ea67069",
-          "itemName": "Braton Prime Barrel",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.28483705259348174
-        },
-        {
-          "_id": "48fe1f6902db4e025280c5481068ae49",
-          "itemName": "Bronco Prime Receiver",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.5179926340770868
-        }
-      ]
-    },
-    {
-      "relic": "Meso V17",
-      "relicValue": 0,
-      "items": [
-        {
-          "_id": "f779c6ea92af1b1dc9011a3949e9b83e",
-          "itemName": "Voruna Prime Systems Blueprint",
-          "rarity": "Uncommon",
-          "chance": 10,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.00010000000000000002
-        },
-        {
-          "_id": "6b65b2d83a1cdc91c169e5c3949fb1f5",
-          "itemName": "Paris Prime Grip",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.008000000000000005
-        },
-        {
-          "_id": "f26f6851c1ab0465d385228e19981567",
-          "itemName": "Lavos Prime Blueprint",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.0544
-        },
-        {
-          "_id": "d04c14f2cf28e6707ccb2faae6d6b365",
-          "itemName": "Corufell Prime Blueprint",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.1350703733334322
-        },
-        {
-          "_id": "bd60f5414db72b77df25741fb54ccad1",
-          "itemName": "Akbronco Prime Blueprint",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.28483705259348174
-        },
-        {
-          "_id": "f1d3923651587359f9444f183330e4c2",
-          "itemName": "Forma Blueprint",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.5179926340770868
-        }
-      ]
-    },
-    {
-      "relic": "Neo C10",
-      "relicValue": 0,
-      "items": [
-        {
-          "_id": "a01e2194d22ec638e14cde901c746fc9",
-          "itemName": "Corufell Prime Receiver",
-          "rarity": "Uncommon",
-          "chance": 10,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.00010000000000000002
-        },
-        {
-          "_id": "42019f4e46cf624e639f03cf6d26a1ad",
-          "itemName": "Styanax Prime Systems Blueprint",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.008000000000000005
-        },
-        {
-          "_id": "3efad7425a3edc25a3bca401dadea294",
-          "itemName": "Afentis Prime Barrel",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.0544
-        },
-        {
-          "_id": "f1d3923651587359f9444f183330e4c2",
-          "itemName": "Forma Blueprint",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.1350703733334322
-        },
-        {
-          "_id": "40e2febc8810c68d9c79b57894928d4d",
-          "itemName": "Caliban Prime Chassis Blueprint",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.28483705259348174
-        },
-        {
-          "_id": "c534d3c6c7c29b9891620a6411234912",
-          "itemName": "Braton Prime Stock",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.5179926340770868
-        }
-      ]
-    },
-    {
-      "relic": "Lith C15",
-      "relicValue": 0,
-      "items": [
-        {
-          "_id": "1f87a97213aee80f5f8b4d93be5b88f4",
-          "itemName": "Cedo Prime Blueprint",
-          "rarity": "Uncommon",
-          "chance": 10,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.00010000000000000002
-        },
-        {
-          "_id": "917913507c87e2f53b20c9e500f08d49",
-          "itemName": "Yareli Prime Blueprint",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.008000000000000005
-        },
-        {
-          "_id": "d9f5d19082a2b4229a4bcc696099a096",
-          "itemName": "2X Forma Blueprint",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.0544
-        },
-        {
-          "_id": "9d57488a201b68b9773fd1ffaf3a5613",
-          "itemName": "Corufell Prime Stock",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.1350703733334322
-        },
-        {
-          "_id": "98b23d357d7a99755cc011c34bb60482",
-          "itemName": "Burston Prime Receiver",
+          "_id": "64f85f8ffff7d9ce68a774addc8ea2ba",
+          "itemName": "Sarofang Prime Handle",
           "rarity": "Uncommon",
           "chance": 16.67,
           "price": 0,
@@ -427,12 +67,12 @@
       ]
     },
     {
-      "relic": "Neo Y2",
+      "relic": "Lith A14",
       "relicValue": 0,
       "items": [
         {
-          "_id": "688746ef117b561aafc9560e205e2554",
-          "itemName": "Yareli Prime Systems Blueprint",
+          "_id": "ff3c6fe717140cf36d17f502b0c96405",
+          "itemName": "Alternox Prime Stock",
           "rarity": "Uncommon",
           "chance": 10,
           "price": 0,
@@ -440,8 +80,8 @@
           "weight": 0.00010000000000000002
         },
         {
-          "_id": "f7c86a8bc474dccdfa54a9d49b0d3dd4",
-          "itemName": "Steflos Prime Blueprint",
+          "_id": "5f7ba5e91066043720f8bf79c4aacdd2",
+          "itemName": "Kullervo Prime Chassis Blueprint",
           "rarity": "Uncommon",
           "chance": 20,
           "price": 0,
@@ -449,8 +89,8 @@
           "weight": 0.008000000000000005
         },
         {
-          "_id": "d9f5d19082a2b4229a4bcc696099a096",
-          "itemName": "2X Forma Blueprint",
+          "_id": "0e3fbe815c79cfea9ea621f8d439125a",
+          "itemName": "Athodai Prime Receiver",
           "rarity": "Uncommon",
           "chance": 20,
           "price": 0,
@@ -458,8 +98,8 @@
           "weight": 0.0544
         },
         {
-          "_id": "5b00ba6ba06a134d04e418354800fdd5",
-          "itemName": "Burston Prime Stock",
+          "_id": "c534d3c6c7c29b9891620a6411234912",
+          "itemName": "Braton Prime Stock",
           "rarity": "Uncommon",
           "chance": 16.67,
           "price": 0,
@@ -467,8 +107,8 @@
           "weight": 0.1350703733334322
         },
         {
-          "_id": "0ccb2f31edf63874519f220e2705378f",
-          "itemName": "Venato Prime Handle",
+          "_id": "c16dafff7a71a6898079dc3d54921068",
+          "itemName": "Orthos Prime Handle",
           "rarity": "Uncommon",
           "chance": 16.67,
           "price": 0,
@@ -476,8 +116,8 @@
           "weight": 0.28483705259348174
         },
         {
-          "_id": "2b7cff1b49e8ae5d7fb5fd77e602ad0f",
-          "itemName": "Lex Prime Blueprint",
+          "_id": "f1d3923651587359f9444f183330e4c2",
+          "itemName": "Forma Blueprint",
           "rarity": "Uncommon",
           "chance": 16.67,
           "price": 0,
@@ -487,72 +127,12 @@
       ]
     },
     {
-      "relic": "Axi S21",
+      "relic": "Axi K14",
       "relicValue": 0,
       "items": [
         {
-          "_id": "0d8195ec33734a0f3d278a30baff4dd5",
-          "itemName": "Steflos Prime Barrel",
-          "rarity": "Uncommon",
-          "chance": 10,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.00010000000000000002
-        },
-        {
-          "_id": "d9f5d19082a2b4229a4bcc696099a096",
-          "itemName": "2X Forma Blueprint",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.008000000000000005
-        },
-        {
-          "_id": "49e5369cbe8a770bac6146363e21a416",
-          "itemName": "Gyre Prime Blueprint",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.0544
-        },
-        {
-          "_id": "40e2febc8810c68d9c79b57894928d4d",
-          "itemName": "Caliban Prime Chassis Blueprint",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.1350703733334322
-        },
-        {
-          "_id": "cc8a9cc9bf370bea48c56008ef89d81d",
-          "itemName": "Dual Zoren Prime Handle",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.28483705259348174
-        },
-        {
-          "_id": "d890a5b6f5954ba2e14eb3301e47cc09",
-          "itemName": "Cedo Prime Stock",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.5179926340770868
-        }
-      ]
-    },
-    {
-      "relic": "Lith A13",
-      "relicValue": 0,
-      "items": [
-        {
-          "_id": "969291d093c7813b41a8eab0a9f2c80f",
-          "itemName": "Alternox Prime Blueprint",
+          "_id": "a99df4b492abbc77d49d978f113ee7a4",
+          "itemName": "Kullervo Prime Neuroptics Blueprint",
           "rarity": "Uncommon",
           "chance": 10,
           "price": 0,
@@ -569,68 +149,8 @@
           "weight": 0.008000000000000005
         },
         {
-          "_id": "3336f530a81de4eaacf1aad85d73efd6",
-          "itemName": "Dual Zoren Prime Blueprint",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.0544
-        },
-        {
-          "_id": "d154939f4cb78451b15cab4d65b0459f",
-          "itemName": "Steflos Prime Receiver",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.1350703733334322
-        },
-        {
-          "_id": "9d8e76b94105f92d4bfedb4bc15e14fc",
-          "itemName": "Paris Prime Lower Limb",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.28483705259348174
-        },
-        {
-          "_id": "371732a7c5612bde4c88027a2224814d",
-          "itemName": "Fang Prime Blade",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.5179926340770868
-        }
-      ]
-    },
-    {
-      "relic": "Meso D9",
-      "relicValue": 0,
-      "items": [
-        {
-          "_id": "69332713a59b6dd9e98fb9db7a1a03de",
-          "itemName": "Dual Zoren Prime Blade",
-          "rarity": "Uncommon",
-          "chance": 10,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.00010000000000000002
-        },
-        {
-          "_id": "ac767d2757b12d43d91f6ecfd701bc1a",
-          "itemName": "Steflos Prime Stock",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.008000000000000005
-        },
-        {
-          "_id": "61a12221b53f2adcf2a4ef786cd34900",
-          "itemName": "Cedo Prime Receiver",
+          "_id": "33374e791ac9f2a6378044d1458f683a",
+          "itemName": "Kompressa Prime Receiver",
           "rarity": "Uncommon",
           "chance": 20,
           "price": 0,
@@ -647,6 +167,426 @@
           "weight": 0.1350703733334322
         },
         {
+          "_id": "fa5971ba347995f7ffb5ad78a07107ca",
+          "itemName": "Paris Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.28483705259348174
+        },
+        {
+          "_id": "86ed1787bf3fd50bf9e2b62df683a12c",
+          "itemName": "Lex Prime Barrel",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.5179926340770868
+        }
+      ]
+    },
+    {
+      "relic": "Meso S16",
+      "relicValue": 0,
+      "items": [
+        {
+          "_id": "0d8195ec33734a0f3d278a30baff4dd5",
+          "itemName": "Steflos Prime Barrel",
+          "rarity": "Uncommon",
+          "chance": 10,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.00010000000000000002
+        },
+        {
+          "_id": "faef47be7c183163ace61cb3a1d359a9",
+          "itemName": "Kullervo Prime Systems Blueprint",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.008000000000000005
+        },
+        {
+          "_id": "3287aecbf624c51485dbbde7a8115d41",
+          "itemName": "Venato Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.0544
+        },
+        {
+          "_id": "d04c14f2cf28e6707ccb2faae6d6b365",
+          "itemName": "Corufell Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.1350703733334322
+        },
+        {
+          "_id": "3535d5eed7720f117b9dee5baaa53af1",
+          "itemName": "Bronco Prime Barrel",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.28483705259348174
+        },
+        {
+          "_id": "7a694ab7c05e0ee235ee4dd6873dd20f",
+          "itemName": "Alternox Prime Receiver",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.5179926340770868
+        }
+      ]
+    },
+    {
+      "relic": "Lith R6",
+      "relicValue": 0,
+      "items": [
+        {
+          "_id": "58209475e11ff328518e87741e38cb83",
+          "itemName": "Rauta Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 10,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.00010000000000000002
+        },
+        {
+          "_id": "2aeb605b226d5a8caaf58ef1d3d9e537",
+          "itemName": "Fang Prime Handle",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.008000000000000005
+        },
+        {
+          "_id": "d9f5d19082a2b4229a4bcc696099a096",
+          "itemName": "2X Forma Blueprint",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.0544
+        },
+        {
+          "_id": "13e6958cae369b25a72739bcdfdfa13e",
+          "itemName": "Perigale Prime Stock",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.1350703733334322
+        },
+        {
+          "_id": "fbd093234df1b676f811caa64a5e4381",
+          "itemName": "Kompressa Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.28483705259348174
+        },
+        {
+          "_id": "346b26c8bf197c415ac758b6c6894f04",
+          "itemName": "Styanax Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.5179926340770868
+        }
+      ]
+    },
+    {
+      "relic": "Meso V18",
+      "relicValue": 0,
+      "items": [
+        {
+          "_id": "1c98bd13432b36aa94e43217fade7dcd",
+          "itemName": "Vadarya Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 10,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.00010000000000000002
+        },
+        {
+          "_id": "a5e8e0c5993cac61603bd5c97f1e634c",
+          "itemName": "Orthos Prime Blade",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.008000000000000005
+        },
+        {
+          "_id": "085dc2caa03edfdbf41d068efa6b72d0",
+          "itemName": "Caliban Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.0544
+        },
+        {
+          "_id": "0a77ed2c833c4f2f47af15e1a5b8bdef",
+          "itemName": "Rauta Prime Barrel",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.1350703733334322
+        },
+        {
+          "_id": "98b23d357d7a99755cc011c34bb60482",
+          "itemName": "Burston Prime Receiver",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.28483705259348174
+        },
+        {
+          "_id": "5f5d4e8af0e50af9682e2242388abf4a",
+          "itemName": "Athodai Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.5179926340770868
+        }
+      ]
+    },
+    {
+      "relic": "Neo R6",
+      "relicValue": 0,
+      "items": [
+        {
+          "_id": "7e709b4dbe8aa9cab2db1508cf953860",
+          "itemName": "Rauta Prime Receiver",
+          "rarity": "Uncommon",
+          "chance": 10,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.00010000000000000002
+        },
+        {
+          "_id": "6df04cc456c68941793d2c817987114c",
+          "itemName": "Akbronco Prime Link",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.008000000000000005
+        },
+        {
+          "_id": "757f0564a054758e392a5e50ff911d6b",
+          "itemName": "Voruna Prime Neuroptics Blueprint",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.0544
+        },
+        {
+          "_id": "9d8e76b94105f92d4bfedb4bc15e14fc",
+          "itemName": "Paris Prime Lower Limb",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.1350703733334322
+        },
+        {
+          "_id": "b3182139dda9df5dc42d018a9692c8d0",
+          "itemName": "Citrine Prime Chassis Blueprint",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.28483705259348174
+        },
+        {
+          "_id": "27b3d3259c2f10457bd73f830ea67069",
+          "itemName": "Braton Prime Barrel",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.5179926340770868
+        }
+      ]
+    },
+    {
+      "relic": "Axi K13",
+      "relicValue": 0,
+      "items": [
+        {
+          "_id": "8c3eb5e7c3acc6072d20440f2c58acc6",
+          "itemName": "Kompressa Prime Barrel",
+          "rarity": "Uncommon",
+          "chance": 10,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.00010000000000000002
+        },
+        {
+          "_id": "22558ac1567edab5d9e85548c0c06e9b",
+          "itemName": "Rauta Prime Stock",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.008000000000000005
+        },
+        {
+          "_id": "fc87db6c19fc234aefe4f000b6ee5974",
+          "itemName": "Kestrel Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.0544
+        },
+        {
+          "_id": "d154939f4cb78451b15cab4d65b0459f",
+          "itemName": "Steflos Prime Receiver",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.1350703733334322
+        },
+        {
+          "_id": "346b26c8bf197c415ac758b6c6894f04",
+          "itemName": "Styanax Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.28483705259348174
+        },
+        {
+          "_id": "40e2febc8810c68d9c79b57894928d4d",
+          "itemName": "Caliban Prime Chassis Blueprint",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.5179926340770868
+        }
+      ]
+    },
+    {
+      "relic": "Axi A24",
+      "relicValue": 0,
+      "items": [
+        {
+          "_id": "969291d093c7813b41a8eab0a9f2c80f",
+          "itemName": "Alternox Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 10,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.00010000000000000002
+        },
+        {
+          "_id": "2f1a526a94cf4e5e64a3e8781f8dd3cf",
+          "itemName": "Daikyu Prime Upper Limb",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.008000000000000005
+        },
+        {
+          "_id": "3efad7425a3edc25a3bca401dadea294",
+          "itemName": "Afentis Prime Barrel",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.0544
+        },
+        {
+          "_id": "886c04af48eaf4e986c538bb6d0ea5ec",
+          "itemName": "Yareli Prime Chassis Blueprint",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.1350703733334322
+        },
+        {
+          "_id": "50cbb3876abcc7c43a11a2f7ba67f4e2",
+          "itemName": "Vitrica Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.28483705259348174
+        },
+        {
+          "_id": "c02f4f2d913f96493c8518cdf7248219",
+          "itemName": "Bronco Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.5179926340770868
+        }
+      ]
+    },
+    {
+      "relic": "Neo C12",
+      "relicValue": 0,
+      "items": [
+        {
+          "_id": "707f2127411bf4138b44ec8fc4d36d32",
+          "itemName": "Caliban Prime Systems Blueprint",
+          "rarity": "Uncommon",
+          "chance": 10,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.00010000000000000002
+        },
+        {
+          "_id": "9d56802a47f23d9c0a55a372fe9b9a7f",
+          "itemName": "Vitrica Prime Blade",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.008000000000000005
+        },
+        {
+          "_id": "49e5369cbe8a770bac6146363e21a416",
+          "itemName": "Gyre Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.0544
+        },
+        {
+          "_id": "bd96716dfe22b562f893d0a5446d4512",
+          "itemName": "Lex Prime Receiver",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.1350703733334322
+        },
+        {
           "_id": "e61312444582286971e7fa69d81c474f",
           "itemName": "Burston Prime Blueprint",
           "rarity": "Uncommon",
@@ -656,8 +596,128 @@
           "weight": 0.28483705259348174
         },
         {
+          "_id": "f1d3923651587359f9444f183330e4c2",
+          "itemName": "Forma Blueprint",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.5179926340770868
+        }
+      ]
+    },
+    {
+      "relic": "Meso V20",
+      "relicValue": 0,
+      "items": [
+        {
+          "_id": "39c43ce6993d2c59e1d0399081f994fb",
+          "itemName": "Vitrica Prime Handle",
+          "rarity": "Uncommon",
+          "chance": 10,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.00010000000000000002
+        },
+        {
+          "_id": "33374e791ac9f2a6378044d1458f683a",
+          "itemName": "Kompressa Prime Receiver",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.008000000000000005
+        },
+        {
+          "_id": "d9f5d19082a2b4229a4bcc696099a096",
+          "itemName": "2X Forma Blueprint",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.0544
+        },
+        {
+          "_id": "0b7ed6b25bd73482918e6ca88ab1c030",
+          "itemName": "Kestrel Prime Blade",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.1350703733334322
+        },
+        {
           "_id": "5c6b1c9bf2fef923fdadfa0b395529df",
           "itemName": "Paris Prime Upper Limb",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.28483705259348174
+        },
+        {
+          "_id": "1c98bd13432b36aa94e43217fade7dcd",
+          "itemName": "Vadarya Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.5179926340770868
+        }
+      ]
+    },
+    {
+      "relic": "Meso V21",
+      "relicValue": 0,
+      "items": [
+        {
+          "_id": "39c43ce6993d2c59e1d0399081f994fb",
+          "itemName": "Vitrica Prime Handle",
+          "rarity": "Uncommon",
+          "chance": 10,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.00010000000000000002
+        },
+        {
+          "_id": "33374e791ac9f2a6378044d1458f683a",
+          "itemName": "Kompressa Prime Receiver",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.008000000000000005
+        },
+        {
+          "_id": "d9f5d19082a2b4229a4bcc696099a096",
+          "itemName": "2X Forma Blueprint",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.0544
+        },
+        {
+          "_id": "0b7ed6b25bd73482918e6ca88ab1c030",
+          "itemName": "Kestrel Prime Blade",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.1350703733334322
+        },
+        {
+          "_id": "5c6b1c9bf2fef923fdadfa0b395529df",
+          "itemName": "Paris Prime Upper Limb",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.28483705259348174
+        },
+        {
+          "_id": "2b7cff1b49e8ae5d7fb5fd77e602ad0f",
+          "itemName": "Lex Prime Blueprint",
           "rarity": "Uncommon",
           "chance": 16.67,
           "price": 0,
