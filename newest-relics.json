@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:42:16.868Z",
+  "generatedAt": "2026-12-21T04:22:09.905Z",
   "setItems": [
     "Kullervo Prime",
     "Rauta Prime",
@@ -607,66 +607,6 @@
       ]
     },
     {
-      "relic": "Meso V20",
-      "relicValue": 0,
-      "items": [
-        {
-          "_id": "39c43ce6993d2c59e1d0399081f994fb",
-          "itemName": "Vitrica Prime Handle",
-          "rarity": "Uncommon",
-          "chance": 10,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.00010000000000000002
-        },
-        {
-          "_id": "33374e791ac9f2a6378044d1458f683a",
-          "itemName": "Kompressa Prime Receiver",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.008000000000000005
-        },
-        {
-          "_id": "d9f5d19082a2b4229a4bcc696099a096",
-          "itemName": "2X Forma Blueprint",
-          "rarity": "Uncommon",
-          "chance": 20,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.0544
-        },
-        {
-          "_id": "0b7ed6b25bd73482918e6ca88ab1c030",
-          "itemName": "Kestrel Prime Blade",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.1350703733334322
-        },
-        {
-          "_id": "5c6b1c9bf2fef923fdadfa0b395529df",
-          "itemName": "Paris Prime Upper Limb",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.28483705259348174
-        },
-        {
-          "_id": "1c98bd13432b36aa94e43217fade7dcd",
-          "itemName": "Vadarya Prime Blueprint",
-          "rarity": "Uncommon",
-          "chance": 16.67,
-          "price": 0,
-          "priceKnown": false,
-          "weight": 0.5179926340770868
-        }
-      ]
-    },
-    {
       "relic": "Meso V21",
       "relicValue": 0,
       "items": [
@@ -718,6 +658,66 @@
         {
           "_id": "2b7cff1b49e8ae5d7fb5fd77e602ad0f",
           "itemName": "Lex Prime Blueprint",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.5179926340770868
+        }
+      ]
+    },
+    {
+      "relic": "Meso V20",
+      "relicValue": 0,
+      "items": [
+        {
+          "_id": "39c43ce6993d2c59e1d0399081f994fb",
+          "itemName": "Vitrica Prime Handle",
+          "rarity": "Uncommon",
+          "chance": 10,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.00010000000000000002
+        },
+        {
+          "_id": "33374e791ac9f2a6378044d1458f683a",
+          "itemName": "Kompressa Prime Receiver",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.008000000000000005
+        },
+        {
+          "_id": "d9f5d19082a2b4229a4bcc696099a096",
+          "itemName": "2X Forma Blueprint",
+          "rarity": "Uncommon",
+          "chance": 20,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.0544
+        },
+        {
+          "_id": "0b7ed6b25bd73482918e6ca88ab1c030",
+          "itemName": "Kestrel Prime Blade",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.1350703733334322
+        },
+        {
+          "_id": "5c6b1c9bf2fef923fdadfa0b395529df",
+          "itemName": "Paris Prime Upper Limb",
+          "rarity": "Uncommon",
+          "chance": 16.67,
+          "price": 0,
+          "priceKnown": false,
+          "weight": 0.28483705259348174
+        },
+        {
+          "_id": "1c98bd13432b36aa94e43217fade7dcd",
+          "itemName": "Vadarya Prime Blueprint",
           "rarity": "Uncommon",
           "chance": 16.67,
           "price": 0,
